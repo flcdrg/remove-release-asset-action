@@ -856,7 +856,7 @@ SOFTWARE.
 ---
 
 Name: brace-expansion
-Version: 5.0.12
+Version: 5.1.2
 License: MIT
 Private: false
 Description: Brace expansion as known from sh/bash
@@ -957,7 +957,7 @@ software or this license, under any kind of legal claim.***
 ---
 
 Name: minimatch
-Version: 11.0.6
+Version: 11.0.10
 License: BlueOak-1.0.0
 Private: false
 Description: a glob matcher in javascript
