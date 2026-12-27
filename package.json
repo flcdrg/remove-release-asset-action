@@ -29,7 +29,7 @@
     "@actions/core": "^3.0.1",
     "@actions/exec": "^3.0.0",
     "@actions/github": "^9.1.1",
-    "minimatch": "^11.0.21",
+    "minimatch": "^11.0.27",
     "tslib": "^2.9.1"
   },
   "devDependencies": {
@@ -40,9 +40,9 @@
     "@rollup/plugin-node-resolve": "^16.1.0",
     "@rollup/plugin-typescript": "^12.4.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.75.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "eslint": "^10.17.0",
     "eslint-plugin-github": "^6.1.2",
     "eslint-plugin-jest": "^29.18.3",
@@ -62,5 +62,5 @@
   "engines": {
     "node": ">=24.0.0 <25.0.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0"
 }
