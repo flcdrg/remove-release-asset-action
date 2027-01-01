@@ -813,7 +813,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ---
 
 Name: minimatch
-Version: 11.0.28
+Version: 11.0.31
 License: BlueOak-1.0.0
 Private: false
 Description: a glob matcher in javascript
